@@ -18,8 +18,8 @@ void main() {
         IO.println("===== MENUJA E KAFESE =====");
         IO.println("1. Espresso 1.0€");
         IO.println("2. Mahcciato 1.20€");
-        IO.println("3. Latte 1.50€");
-        IO.println("4. Cappuccino 1.60€");
+        IO.println("3. Latte 1.20€");
+        IO.println("4. Cappuccino 1.20€");
 
         var coffee = Integer.parseInt(
                 IO.readln("Zgjedhni kafen: ")
@@ -51,7 +51,7 @@ void main() {
         } else if (coffee >= 2) {
 
             // 5. Kafe me qumesht
-            IO.println("Madhesia: S/M/L");
+            IO.println("Madhesia: S/M +0.30€/L +0.40€");
 
             var size = IO.readln("Zgjedhni madhesine: ");
 
